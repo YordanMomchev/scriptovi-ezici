@@ -1,0 +1,29 @@
+N = int(input("Enter number:  "))
+
+if N <= 0:
+    print("nevaliden")
+
+else:
+    positive = 0
+    negative = 0
+    zero = 0
+
+    for i in range(N):
+        number = int(input())
+
+        if number > 0:
+            positive += 1
+
+        elif number < 0:
+            negative += 1
+
+
+
+        else:
+            zero += 1
+
+
+
+    print("+:  ", positive)
+    print("-:  ", negative)
+    print("0:  ", zero)
