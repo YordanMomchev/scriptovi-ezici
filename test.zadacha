@@ -1,0 +1,43 @@
+sum = 0
+broi = 0
+
+otlichni = 0
+
+ocenka = int(input("Enter ocenka:  \n"))
+
+
+
+
+if ocenka == 0:
+    print("ocenki yok")
+
+
+else:
+    while ocenka != 0:
+        if ocenka < 2 or ocenka > 6:
+            print("nevalidna")
+
+
+        else:
+            sum += ocenka
+            broi += 1
+
+
+
+            if ocenka == 6:
+                otlichni += 1
+
+
+        ocenka = int(input())
+
+    
+        
+
+
+
+sreden_uspeh = sum / broi
+   
+print(f"average : {sreden_uspeh:.2f}")
+print(f"A+: {otlichni}")
+      
+     
