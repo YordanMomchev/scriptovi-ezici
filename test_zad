@@ -1,0 +1,24 @@
+N = int(input("Enter N:  "))
+
+if N < 1:
+    print("nevaldno")
+
+
+else:
+    sum = 0
+    sum_even = 0
+
+    proizvedenie = 1
+
+    for i in range(1, N + 1):
+        sum += i
+
+        if i % 2 == 0:
+            sum_even += i
+
+        proizvedenie *= i
+
+    print("sum:  ", sum)
+    
+    print("Sum even,:  ", sum_even)
+    print("Proizvedenie:  ", proizvedenie)
